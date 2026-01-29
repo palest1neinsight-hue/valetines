@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Will you be my Valentine :OOOOOOOOO?</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>💘</text></svg>">
+</head>
+<body>
+    <main class="container">
+        <!-- Question Screen (initial state) -->
+        <section id="questionScreen" class="screen active">
+            <div class="card">
+                <h1 class="title">Will you be my Valentineee?</h1>
+                
+                <div class="gif-container">
+                    <img 
+                        id="gif" 
+                        src="bear.gif" 
+                        alt="Cute animated hearts"
+                        class="gif"
+                    >
+                </div>  
+                
+                <div class="button-group">
+                    <button 
+                        id="yesButton" 
+                        class="btn btn-yes"
+                        aria-label="Yes, I will be your Valentine"
+                    >
+                        YES 
+                    </button>
+                    
+                    <div class="no-button-wrapper">
+                        <button 
+                            id="noButton" 
+                            class="btn btn-no"
+                            aria-label="No, I won't be your Valentine"
+                        >
+                            No
+                        </button>
+                    </div>
+                </div>
+                
+                <p class="hint">Hint: Yes is ur only choice >:c</p>
+            </div>
+        </section>
+        
+        <!-- Celebration Screen (hidden initially) -->
+        <section id="celebrationScreen" class="screen">
+            <div class="card">
+                <h1 class="title celebration-title">YAYAYAYAYAYAYAYYY</h1>
+                
+                <div class="gif-container">
+                    <img 
+                        id="celebrationGif" 
+                        src="happy.gif" 
+                        alt="Celebratory hearts animation"
+                        class="gif"
+                    >
+                </div>
+                
+                <div class="message-container">
+                    <p class="celebration-text">Thats my goodgirl :P</p>
+                    <p class="celebration-text">See you on Valentines :O </p>
+                </div>
+                
+                <canvas id="confettiCanvas" class="confetti-canvas"></canvas>
+                
+                <button 
+                    id="restartButton" 
+                    class="btn btn-restart"
+                    aria-label="Restart and ask again"
+                >
+                    Ask me again :>
+                </button>
+            </div>
+        </section>
+        
+        <!-- Decorative elements -->
+        <!-- <div class="hearts-container">
+            <div class="heart">💗</div>
+            <div class="heart">💖</div>
+            <div class="heart">💓</div>
+            <div class="heart">💞</div>
+            <div class="heart">💕</div>
+        </div> -->
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
